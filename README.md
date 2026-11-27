@@ -1,0 +1,2 @@
+# IrasutoyaPy
+いらすとやのためのPythonライブラリ
