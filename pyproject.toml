@@ -1,0 +1,11 @@
+[project]
+name = "irasutoyapy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "beautifulsoup4>=4.15.0",
+    "httpx>=0.29.0",
+]
