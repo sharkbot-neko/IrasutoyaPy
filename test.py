@@ -5,7 +5,11 @@ import irasutoya
 client = irasutoya.IrasutoyaClient()
 
 async def main():
-    irasuto = await client.fetch_irasuto("/2013/02/50.html")
+    path = client.get_url_path("https://www.irasutoya.com/2026/07/blog-post.html")
+
+    print(path)
+
+    irasuto = await client.fetch_irasuto(path)
 
     print(irasuto.title)
     print(irasuto.postdate)

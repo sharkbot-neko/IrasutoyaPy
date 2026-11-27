@@ -3,15 +3,15 @@ from bs4 import BeautifulSoup
 from typing import List
 
 class Irasuto:
-    alt: str
-    src: str
+    alt: str # img > alt
+    src: str # img > src
 
     def __init__(self, alt: str = "", src: str = ""):
         self.alt = alt
         self.src = src
 
     @property
-    def url(self):
+    def url(self): # srcをurlにリダイレクト
         return self.src
 
 class Irasutos:
